@@ -1,1 +1,4 @@
-Welcome to the VSH1-hopverkefni wiki!
+#Velkominn á wiki síðu VSH1!
+
+Hér eru hýstar sameiginlegar ritgerðir nemenda í dreifinámi.
+___
