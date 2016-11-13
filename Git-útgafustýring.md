@@ -1,4 +1,4 @@
-## Git útgáfustýring - Git version control system 
+## Git version control system 
 
 ### Á Git geta nemendur:
 <ol>
