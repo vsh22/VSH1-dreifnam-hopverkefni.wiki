@@ -7,8 +7,8 @@
 ##Um leikinn
 Leikurinn var kennsluleikur sem miðar við að þú sért á leið með vagnalest frá ausurströnd USA til Orgegon og þurfir að byrja á að kkaupa aðföng og vistir og svo gerist ýmislegt á leiðinni, þú þarf að veiða þér í matinn, fara yfir mikil fljót, vagnhjól brotna, indjánar ráðast á vagnalestina, vistir getur þrotið o.s.frv. 
 ##Sagan
-Þetta var skemmtilegur leikur og er víst ennþá spilaður en auðvitað í mikið  fullkomnari útgáfu. Hérna fann ég spilun á eldgamalli útgáfu en mig minnir að í þessari útgáfu sem ég var með hafi ekki verið neinar myndir, það hafi eingöngu verið textaleikur.
-Sjá nánari umsfjöllun: https://en.wikipedia.org/wiki/The_Oregon_Trail_(video_game)
+Þetta var skemmtilegur leikur og er víst ennþá spilaður en auðvitað í mikið  fullkomnari útgáfu. Hérna fann ég spilun á eldgamalli útgáfu en mig minnir að í þessari útgáfu sem ég var með hafi ekki verið neinar myndir, það hafi eingöngu verið textaleikur. https://www.youtube.com/watch?v=29UIyhSrF6I
+Sjá nánari umsfjöllun um tölvuleikinn: https://en.wikipedia.org/wiki/The_Oregon_Trail_(video_game)
 
 ##Pallaleikur á Sinclair Spectrum
 
