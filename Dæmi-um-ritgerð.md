@@ -8,10 +8,9 @@
 
 ##Pallaleikur á Sinclair Spectrum
 
-Þegar ég seinna eignaðist mína fyrstu heimilistölvu Sinclair Spectrum þá tengdi ég hana við sjónvarpið og skrifaði inn og breytti mörgum leikjum.  Þannig lærði ég Basic forritun, gegnum að skrifa upp og breyta leikjum. Ég sé að fyrsti íslenski útgefni tölvuleikurinn Sjóorrusta sem  feðgarnir Erlingur Örn Jónsson og Jón Erlings Jónsson  hönnuðu og forrituðu árið1986 er er núna orðinn safngripur.
+Þegar ég seinna eignaðist mína fyrstu heimilistölvu Sinclair Spectrum þá tengdi ég hana við sjónvarpið og skrifaði inn og breytti mörgum leikjum.  Þannig lærði ég Basic forritun, gegnum að skrifa upp og breyta leikjum. Ég sé að fyrsti íslenski útgefni tölvuleikurinn Sjóorrusta sem  feðgarnir Erlingur Örn Jónsson og Jón Erlings Jónsson  hönnuðu og forrituðu árið 1986 er núna orðinn safngripur.
 
-Heimild:
-Salvör Kristjana Gissurardóttir
+Heimild: Salvör Kristjana Gissurardóttir
 Upplýsingatækni í námi og kennslu, stjórnmál og áhrif tæknibreytinga á líf og störf fólks
 
-<a href="http://salvor.is/?p=357">http://salvor.is</a>
+Vefsíða: <a href="http://salvor.is/?p=357">http://salvor.is</a>
